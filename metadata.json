@@ -1,0 +1,6 @@
+{
+  "name": "KPC CONNECT",
+  "description": "Plateforme numérique intégrée du Groupe Scolaire Kerfala Person Camara (KPC) à Boké, Guinée.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

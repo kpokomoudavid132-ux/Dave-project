@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">KPC CONNECT</string>
+    <string name="school_full_name">GROUPE SCOLAIRE KERFALA PERSON CAMARA</string>
+    <string name="school_location">Boké, République de Guinée</string>
+    <string name="school_motto">Rigueur – Efficacité – Réussite</string>
+    <string name="currency_gnf">GNF</string>
+    <string name="default_receiving_number">611928352</string>
+    <string name="default_beneficiary">Comptabilité du Groupe Scolaire Kerfala Person Camara</string>
+    <string name="demo_mode_badge">MODE TEST / DÉMONSTRATION (FICTIF)</string>
+    <string name="prod_mode_badge">MODE PRODUCTION</string>
+</resources>
